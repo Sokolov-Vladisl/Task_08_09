@@ -1,0 +1,50 @@
+CREATE TABLE "Employees" (
+	"EMPLOYEE_ID"	INTEGER,
+	"FIRST_NAME"	TEXT,
+	"LAST_NAME"	TEXT,
+	"SALARY"	INTEGER,
+	"COMMISION_PCT"	INTEGER,
+	"MANAGER_ID"	INTEGER,
+	"DEPARTMENT_ID"	INTEGER,
+	PRIMARY KEY("EMPLOYEE_ID")
+);
+
+
+CREATE TABLE "Departments" (
+	"DEPARTMENT_ID"	INTEGER,
+	"DEPARTMENT_NAME"	TEXT,
+	"MANAGER_ID"	INTEGER,
+	PRIMARY KEY("DEPARTMENT_ID")
+);
+
+
+INSERT INTO Employees (EMPLOYEE_ID, FIRST_NAME, LAST_NAME, SALARY, COMMISSION_PCT, MANAGER_ID, DEPARTMENT_ID)
+VALUES
+(1, 'Andrew', 'Smith', 10000, 30, 3, 4),
+(2, 'Harry', 'Larson', 9000, NULL, 1, 3),
+(3, 'Peter', 'Wallson', 7000, 20, NULL, 2),
+(4, 'Nick', 'Parker', 8500, 10, 6, 2),
+(5, 'Alexander', 'Murdok', 8700, NULL, 3, 3),
+(6, 'Victor', 'Wellenberg', 8100, 20, NULL, 4),
+(7, 'Paul', 'Faulnstein', 9200, NULL, 6, 2);
+
+
+INSERT INTO Departments (DEPARTMENT_ID, DEPARTMENT_NAME, MANAGER_ID)
+VALUES
+(1, 'IT', 1),
+(2, 'Marketing', 3),
+(3, 'HR', 7),
+(4, 'Accounting', 6),
+(5, 'Transport', 1);
+
+
+
+
+
+SELECT * FROM Employees
+WHERE MANAGER_ID IS NULL;
+
+
+SELECT DISTINCT e.FIRST_NAME, e.LAST_NAME
+FROM Departments d
+INNER JOIN Employees e ON d.MANAGER_ID = e.EMPLOYEE_ID;

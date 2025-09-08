@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Far\\workplace\\Problem_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{724F1E6B-E30C-47E8-9543-336C0C370A42}|Problem_1\\Problem_1.vcxproj|D:\\Far\\workplace\\Problem_1\\Problem_1\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{724F1E6B-E30C-47E8-9543-336C0C370A42}|Problem_1\\Problem_1.vcxproj|solutionrelative:Problem_1\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{724F1E6B-E30C-47E8-9543-336C0C370A42}|Problem_1\\Problem_1.vcxproj|D:\\Far\\workplace\\Problem_1\\Problem_1\\Functions.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{724F1E6B-E30C-47E8-9543-336C0C370A42}|Problem_1\\Problem_1.vcxproj|solutionrelative:Problem_1\\Functions.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Functions.h",
+              "DocumentMoniker": "D:\\Far\\workplace\\Problem_1\\Problem_1\\Functions.h",
+              "RelativeDocumentMoniker": "Problem_1\\Functions.h",
+              "ToolTip": "D:\\Far\\workplace\\Problem_1\\Problem_1\\Functions.h",
+              "RelativeToolTip": "Problem_1\\Functions.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-08T10:08:55.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.cpp",
+              "DocumentMoniker": "D:\\Far\\workplace\\Problem_1\\Problem_1\\Main.cpp",
+              "RelativeDocumentMoniker": "Problem_1\\Main.cpp",
+              "ToolTip": "D:\\Far\\workplace\\Problem_1\\Problem_1\\Main.cpp",
+              "RelativeToolTip": "Problem_1\\Main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-08T10:08:39.628Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
